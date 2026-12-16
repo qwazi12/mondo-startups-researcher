@@ -11,7 +11,7 @@ Separate from `~/Desktop/AI Video Editing`. Read `memory.md` first, before anyth
    - Verified vs assumed: <what was checked, what wasn't>
    ```
    Keep `## Current State` and `## Pending / Next` current, so any AI agent can pick up and continue from `memory.md` alone.
-2. **Save to GitHub after every turn.** After logging, commit and push: `git add -A && git commit -m "<turn headline>" && git push origin main`. Remote: `github.com/qwazi12/mondo-startups-researcher` (private). Until that repo exists, commit locally and note "push pending" in the log.
+2. **Save to GitHub after every turn.** After logging, commit and push: `git add -A && git commit -m "<turn headline>" && git push origin main`. Remote: `github.com/qwazi12/mondo-startups-researcher` (PUBLIC by user choice: never push secrets or private details). Until that repo exists, commit locally and note "push pending" in the log.
    - Before committing, check `git status`: never commit downloaded research (`Research/`), the skill's own code (`.claude/skills/last30days/`), `Tools/last30days/.venv/`, secrets or `.env` files. `.gitignore` covers these; verify with `git ls-files`, not by reading `.gitignore`.
    - If a push fails, say so in the reply and in the log; don't retry silently.
 3. **Chrome first** for all YouTube research and pulls. vidIQ only for what Chrome can't give; before spending vidIQ credits, say which data and why Chrome can't get it.

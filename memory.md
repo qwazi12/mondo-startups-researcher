@@ -32,13 +32,15 @@ Separate from `~/Desktop/AI Video Editing`. Has its own copy of the last30days s
 - Briefs save to `Research/last30days/`.
 
 ## Pending / Next
-- Repo `qwazi12/mondo-startups-researcher` is PUBLIC (user created it; asked for private). Pushed at user's instruction. Switch to private in GitHub Settings → Danger Zone if wanted.
 - Compare Mondo's low-click thumbnails with the market winners for **Adobe, Binance and Peloton** (Chrome first).
 
 ## Findings so far
 - Mondo's flops are mostly **packaging failures on hot topics**, not script problems. Click-through rates: Adobe 3.1%, Binance 1.7%, AI cameras 2.1%, Peloton 3.0%.
 
 ## Log (append-only, newest first)
+### 2026-12-16 01:12 UTC — Repo stays public
+- Input: "No need to make private it's fine as is for now".
+- Output: recorded the decision in Current State; removed the make-private item from Pending.
 ### 2026-12-16 01:12 UTC — First push to GitHub
 - Input: user created github.com/qwazi12/mondo-startups-researcher and said "Push" after being told it is public.
 - Output: merged GitHub's one-line README (unrelated history), pushed main (5ae5f55) and set tracking. Tracked files: .gitignore, AGENTS.md, CLAUDE.md, README.md, memory.md, Tools/last30days/{README.md,install.sh,run.sh}.
@@ -56,4 +58,4 @@ Separate from `~/Desktop/AI Video Editing`. Has its own copy of the last30days s
 - Install note: the skill copy into this folder stalled once on rsync (Desktop folder; likely iCloud sync), killed and reran; second run finished in ~3 min. yt-dlp 2026.12.12.
 - Test: `Tools/last30days/run.sh "Adobe subscription backlash" --quick` with a 2-subquery plan (subreddits Adobe, photoshop, graphic_design, editors, Design): ~65 s, Reddit 2 threads (49 pts, 66 comments, both r/Adobe), YouTube 2 videos (14 views, 0/2 transcripts at quick depth), Web unreachable (no key, expected). YouTube works, so the run.sh fix is in effect. Results are thin at quick depth: use default depth for real research.
 - Git: local repo only, no remote yet (nothing pushed).
-- Remote `origin` = github.com/qwazi12/mondo-startups-researcher, branch `main`, tracking set; pushed 2026-12-16.
+- Remote `origin` = github.com/qwazi12/mondo-startups-researcher (PUBLIC, by user's choice 2026-12-16: "fine as is for now"), branch `main`, tracking set. Everything pushed here is public: keep secrets and private details out.
