@@ -32,13 +32,17 @@ Separate from `~/Desktop/AI Video Editing`. Has its own copy of the last30days s
 - Briefs save to `Research/last30days/`.
 
 ## Pending / Next
-- Push to private GitHub repo `qwazi12/mondo-startups-researcher` (remote set; repo not created yet: GitHub connector token rejected, gh not installed, browser pane not signed in).
+- Repo `qwazi12/mondo-startups-researcher` is PUBLIC (user created it; asked for private). Pushed at user's instruction. Switch to private in GitHub Settings → Danger Zone if wanted.
 - Compare Mondo's low-click thumbnails with the market winners for **Adobe, Binance and Peloton** (Chrome first).
 
 ## Findings so far
 - Mondo's flops are mostly **packaging failures on hot topics**, not script problems. Click-through rates: Adobe 3.1%, Binance 1.7%, AI cameras 2.1%, Peloton 3.0%.
 
 ## Log (append-only, newest first)
+### 2026-12-16 01:12 UTC — First push to GitHub
+- Input: user created github.com/qwazi12/mondo-startups-researcher and said "Push" after being told it is public.
+- Output: merged GitHub's one-line README (unrelated history), pushed main (5ae5f55) and set tracking. Tracked files: .gitignore, AGENTS.md, CLAUDE.md, README.md, memory.md, Tools/last30days/{README.md,install.sh,run.sh}.
+- Verified vs assumed: repo page loads without sign-in (HTTP 200), so it is public. Research/, the skill's code and its .venv are not tracked (git ls-files).
 ### 2026-12-16 01:10 UTC — Passive GitHub save + turn log rules
 - Input: user asked (via another session) that this project save to GitHub passively and keep a memory.md log of inputs and outputs so any AI agent can continue.
 - Output: added `CLAUDE.md` (standing rules: log each turn, commit + push each turn, Chrome first) and `AGENTS.md` (points other agents to it). Turn-based rule, no background hook.
@@ -52,4 +56,4 @@ Separate from `~/Desktop/AI Video Editing`. Has its own copy of the last30days s
 - Install note: the skill copy into this folder stalled once on rsync (Desktop folder; likely iCloud sync), killed and reran; second run finished in ~3 min. yt-dlp 2026.12.12.
 - Test: `Tools/last30days/run.sh "Adobe subscription backlash" --quick` with a 2-subquery plan (subreddits Adobe, photoshop, graphic_design, editors, Design): ~65 s, Reddit 2 threads (49 pts, 66 comments, both r/Adobe), YouTube 2 videos (14 views, 0/2 transcripts at quick depth), Web unreachable (no key, expected). YouTube works, so the run.sh fix is in effect. Results are thin at quick depth: use default depth for real research.
 - Git: local repo only, no remote yet (nothing pushed).
-- Remote `origin` set to github.com/qwazi12/mondo-startups-researcher (private, to be created); branch `main`. Not pushed yet.
+- Remote `origin` = github.com/qwazi12/mondo-startups-researcher, branch `main`, tracking set; pushed 2026-12-16.
