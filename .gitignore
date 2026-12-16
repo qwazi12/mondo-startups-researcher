@@ -1,0 +1,12 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*auth*.json
+service_account*.json
+# last30days skill: third-party code (reinstall with Tools/last30days/install.sh), its private yt-dlp, and its briefs (quote third-party posts)
+.claude/skills/last30days/
+Tools/last30days/.venv/
+Research/last30days/
