@@ -31,6 +31,7 @@ Separate from `~/Desktop/AI Video Editing`. Has its own copy of the last30days s
 - Briefs save to `Research/last30days/`.
 
 ## Pending / Next
+- Push to private GitHub repo `qwazi12/mondo-startups-researcher` (remote set; repo not created yet: GitHub connector token rejected, gh not installed, browser pane not signed in).
 - Compare Mondo's low-click thumbnails with the market winners for **Adobe, Binance and Peloton** (Chrome first).
 
 ## Findings so far
@@ -43,3 +44,4 @@ Separate from `~/Desktop/AI Video Editing`. Has its own copy of the last30days s
 - Install note: the skill copy into this folder stalled once on rsync (Desktop folder; likely iCloud sync), killed and reran; second run finished in ~3 min. yt-dlp 2026.12.12.
 - Test: `Tools/last30days/run.sh "Adobe subscription backlash" --quick` with a 2-subquery plan (subreddits Adobe, photoshop, graphic_design, editors, Design): ~65 s, Reddit 2 threads (49 pts, 66 comments, both r/Adobe), YouTube 2 videos (14 views, 0/2 transcripts at quick depth), Web unreachable (no key, expected). YouTube works, so the run.sh fix is in effect. Results are thin at quick depth: use default depth for real research.
 - Git: local repo only, no remote yet (nothing pushed).
+- Remote `origin` set to github.com/qwazi12/mondo-startups-researcher (private, to be created); branch `main`. Not pushed yet.
