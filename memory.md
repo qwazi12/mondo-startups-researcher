@@ -3,6 +3,7 @@
 Separate from `~/Desktop/AI Video Editing`. Has its own copy of the last30days skill.
 
 ## Rules
+- **Every turn:** log input and output at the top of `## Log`, then commit and push (details in `CLAUDE.md`; `AGENTS.md` points other agents there).
 - **Chrome first** for all YouTube research and pulls (search, channel pages, video pages, view counts, comments, transcripts).
 - **vidIQ only for what Chrome can't give** (for example click-through rate, impressions, outlier scores, view history). Before spending vidIQ credits, say which data is needed and why Chrome can't get it.
 - A last30days brief is a lead list, not proof. Numbers are as shown on the platform at fetch time.
@@ -38,6 +39,13 @@ Separate from `~/Desktop/AI Video Editing`. Has its own copy of the last30days s
 - Mondo's flops are mostly **packaging failures on hot topics**, not script problems. Click-through rates: Adobe 3.1%, Binance 1.7%, AI cameras 2.1%, Peloton 3.0%.
 
 ## Log (append-only, newest first)
+### 2026-12-16 01:10 UTC — Passive GitHub save + turn log rules
+- Input: user asked (via another session) that this project save to GitHub passively and keep a memory.md log of inputs and outputs so any AI agent can continue.
+- Output: added `CLAUDE.md` (standing rules: log each turn, commit + push each turn, Chrome first) and `AGENTS.md` (points other agents to it). Turn-based rule, no background hook.
+- Verified vs assumed: committed locally; push still pending because the GitHub repo doesn't exist yet.
+### 2026-12-16 00:55 UTC — Private GitHub repo (blocked)
+- Input: create a private GitHub repo and push.
+- Output: blocked (connector token rejected, gh not installed, browser not signed in). Remote set to qwazi12/mondo-startups-researcher.
 ### 2026-12-15 — Folder set up
 - Created this folder; copied last30days (skill + Tools, incl. run.sh fix) from AI Video Editing and reinstalled with `Tools/last30days/install.sh`.
 - Wrote research loop, scorecard and Chrome-first rule.
